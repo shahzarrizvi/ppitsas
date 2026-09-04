@@ -15,7 +15,7 @@ pip install -r requirements.txt
 Python 3.9.20 was used to run the experiments. 
 
 ## Experiments 
-There are two experiments. The first is the data-splitting experiment, which is discussed in Section 4.1 and Appendix F. The second is the weather experiment, which is discussed in Section 5.1 and Appendix I. 
+There are two experiments. The first is the data-splitting experiment, which is discussed in Section 4.1. The second is the weather experiment, which is discussed in Section 5. 
 
 ### Data-splitting experiment
 To run the experiment, run the following command from inside the `.venv` environment.
