@@ -35,7 +35,7 @@ To run the experiment, run the following command from inside the `.venv` environ
 python3 -u less-extreme-weather.py > output/less-extreme-weather/out.log 2>&1
 ```
 
-The output from running the experiment is stored in `output/less-extreme-weather/`. The code for processing the output from the experiment into the Monte Carlo averages and standard errors reported in Tables 2 and 4 is in `results.ipynb`.
+The output from running the experiment is stored in `output/less-extreme-weather/`. The code for processing the output from the experiment into the Monte Carlo averages reported in Table 2 is in `results.ipynb`.
 
 #### More extreme weather
 To run the experiment, run the following command from inside the `.venv` environment.
@@ -44,7 +44,7 @@ To run the experiment, run the following command from inside the `.venv` environ
 python -u more-extreme-weather.py > output/more-extreme-weather/out.log 2>&1
 ```
 
-The output from running the experiment is stored in `output/less-extreme-weather/`. The code for processing the output from the experiment into the Monte Carlo averages and standard errors reported in Tables 2 and 4 is in `results.ipynb`.
+The output from running the experiment is stored in `output/less-extreme-weather/`. The code for processing the output from the experiment into the Monte Carlo averages reported in Table 2 is in `results.ipynb`.
 
 
 
